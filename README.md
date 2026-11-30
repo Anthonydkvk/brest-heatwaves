@@ -5,6 +5,7 @@ probabilistic projections of annual temperature extremes up to 2100 under three 
 (SSP1-2.6, SSP2-4.5, SSP5-8.5).
 
 Group mini-project, MCE / SMA course, IMT Atlantique (2026). The notebook is written in French.
+It was developed as a group on Google Colab and imported to GitHub after completion.
 
 ![Probabilistic projections of the annual maximum temperature in Brest](figures/08_tmax_projections.png)
 
